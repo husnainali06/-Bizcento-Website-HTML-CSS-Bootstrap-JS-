@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Meta -->
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Title -->
+    <title>Bizcento - Home</title>
+
+    <!-- Include Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
+    />
+
+    <!-- font owsem cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Favicons -->
+    <link rel="shortcut icon" href="images/favicon.png" />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Raleway:wght@100;200;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS Core -->
+    <link rel="stylesheet" href="css/core.css" />
+
+    <!-- CSS Theme -->
+    <link id="theme" rel="stylesheet" href="css/all_min.css" />
+  </head>
+
+  <body class="no-margins">
+    <div class="custom-cursor"></div>
+
+    <!-- Body Wrapper -->
+    <div id="body-wrapper" class="animsition">
+      <!-- Header -->
+      <!-- Header -->
+      <header id="header" class="dark">
+        <div class="container">
+          <div class="row align-items-center">
+            <!-- Logo -->
+            <div class="col-md-3">
+              <div class="module module-logo">
+                <a href="index.html">
+                  <img src="images/logo.png" alt="" width="200" />
+                </a>
+              </div>
+            </div>
+
+            <!-- Navigation -->
+
+            <div class="col-md-7">
+              <nav class="module module-navigation left mr-4">
+                <ul id="nav-main" class="nav nav-main">
+                  <!-- Home -->
+                  <li>
+                    <a href="index.html">Home</a>
+                  </li>
+
+                  <!-- Listings -->
+                  <li>
+                    <a href="#">Listings</a>
+                  </li>
+
+                  <!-- Pages -->
+                  <li class="has-dropdown">
+                    <a href="#">Pages</a>
+                    <div class="dropdown-container">
+                      <ul>
+                        <li><a href="page-about.html">About Us</a></li>
+                        <li>
+                          <a href="privacy-policy.html">Privacy Policy</a>
+                        </li>
+                        <li>
+                          <a href="terms-conditions.html">Terms & Conditions</a>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+
+                  <!-- Blog -->
+                  <li>
+                    <a href="blog.html">Blog</a>
+                  </li>
+
+                  <!-- Contact -->
+                  <li>
+                    <a href="contact.html">Contact</a>
+                  </li>
+
+                  <!-- FAQ -->
+                  <li>
+                    <a href="faq.html">FAQ</a>
+                  </li>
+                </ul>
+              </nav>
+            </div>
+
+            <!-- navigarion end -->
+
+            <!-- Login + Language -->
+            <div class="col-md-2 d-flex align-items-center justify-content-end">
+              <a href="login.html" class="btn btn-outline-primary me-2"
+                ><span>Login</span></a
+              >
+              <select
+                class="form-select form-select-sm"
+                style="width: auto"
+                onchange="handleSelect(this)"
+              >
+                <option value="en" selected>English</option>
+                <option value="ar">عربى</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Header / End -->
+
+      <!-- Header -->
+      <header id="header-mobile" class="dark bg-dark">
+        <div class="module module-nav-toggle">
+          <a href="#" id="nav-toggle" data-toggle="panel-mobile">
+            <span></span><span></span><span></span><span></span>
+          </a>
+        </div>
+
+        <div class="module module-logo">
+          <a href="index.html">
+            <img src="images/logo.png" alt="Logo" width="200" />
+          </a>
+        </div>
+
+        <!-- Plain Login text -->
+        <a href="login.html" class="module module-login-text">Login</a>
+      </header>
+
+      <!-- Header / End -->
+
+      <!-- Content -->
+      <div id="content" class="bg-dark dark">
+        <!-- Section - Main -->
+        <section class="section section-main section-main-4 bg-extra-dark">
+          <!-- Content -->
+          <div class="section-main-content padded container">
+            <div class="row">
+              <div class="col-md-5">
+                <h1 class="display-1">Best food in the city!</h1>
+                <h4 class="text-muted mb-5">
+                  Taste it now with our online order!
+                </h4>
+                <a
+                  href="Explore-plan.html"
+                  class="btn btn-outline-primary btn-lg animated"
+                  data-animation="fadeInUp"
+                  data-animation-delay="400"
+                  ><span>Explore Plan</span></a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Image -->
+          <div class="section-main-image">
+            <div class="bg-image bg-parallax">
+              <img src="images/hero-dark.jpg" alt="" />
+            </div>
+          </div>
+        </section>
+        <!-- Section - How BizCento Works -->
+        <section class="section right">
+          <div class="container">
+            <h1 class="mb-6">How BizCento Works</h1>
+            <div class="row">
+              <div class="col-md-6 col-lg-3">
+                <a href="#" class="card-link">
+                  <div class="card-wrapper">
+                    <div class="card">
+                      <div class="card-image text-center p-4">
+                        <i class="fab fa-first-order fa-3x"></i>
+                      </div>
+                      <div class="card-body">
+                        <h5 class="mb-1">Easy Ordering</h5>
+                        <span class="text-muted text-sm"
+                          >Allow customers to place orders easily online.</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3">
+                <a href="#" class="card-link">
+                  <div class="card-wrapper">
+                    <div class="card">
+                      <div class="card-image text-center p-4">
+                        <i class="fas fa-utensils fa-3x"></i>
+                      </div>
+                      <div class="card-body">
+                        <h5 class="mb-1">Restaurant Management</h5>
+                        <span class="text-muted text-sm"
+                          >Efficiently manage orders, inventory, and
+                          staff.</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3">
+                <a href="#" class="card-link">
+                  <div class="card-wrapper">
+                    <div class="card">
+                      <div class="card-image text-center p-4">
+                        <i class="fas fa-chart-line fa-3x"></i>
+                      </div>
+                      <div class="card-body">
+                        <h5 class="mb-1">Real-Time Dashboard</h5>
+                        <span class="text-muted text-sm"
+                          >Access a real-time dashboard for better
+                          control.</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </a>
+              </div>
+              <div class="col-md-6 col-lg-3">
+                <a href="#" class="card-link">
+                  <div class="card-wrapper">
+                    <div class="card">
+                      <div class="card-image text-center p-4">
+                        <i class="fas fa-puzzle-piece fa-3x"></i>
+                      </div>
+                      <div class="card-body">
+                        <h5 class="mb-1">Custom Website</h5>
+                        <span class="text-muted text-sm"
+                          >Increase sales with a fully customized website.</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section Title -->
+        <section class="py-5">
+          <div class="container">
+            <div class="text-center mb-5">
+              <h2 class="fw-bold">See Our Restaurant Templates</h2>
+              <p class="text-muted">
+                Click any template to preview the full website.
+              </p>
+            </div>
+
+            <!-- Template Grid -->
+            <div class="row g-4">
+              <!-- Template Item -->
+              <div class="col-sm-6 col-lg-4">
+                <a
+                  href="https://example1.com"
+                  target="_blank"
+                  class="text-decoration-none"
+                >
+                  <div class="card-img-top border-0 shadow-sm template-card">
+                    <img
+                      src="images/template1.png"
+                      class="card-img-top"
+                      alt="Template 1"
+                    />
+                  </div>
+                </a>
+              </div>
+
+              <div class="col-sm-6 col-lg-4">
+                <a
+                  href="https://example2.com"
+                  target="_blank"
+                  class="text-decoration-none"
+                >
+                  <div class="card-img-top border-0 shadow-sm template-card">
+                    <img
+                      src="images/template2.png"
+                      class="card-img-top"
+                      alt="Template 2"
+                    />
+                  </div>
+                </a>
+              </div>
+
+              <div class="col-sm-6 col-lg-4">
+                <a
+                  href="https://example3.com"
+                  target="_blank"
+                  class="text-decoration-none"
+                >
+                  <div class="card-img-top border-0 shadow-sm template-card">
+                    <img
+                      src="images/template3.png"
+                      class="card-img-top"
+                      alt="Template 3"
+                    />
+                  </div>
+                </a>
+              </div>
+
+              <div class="col-sm-6 col-lg-4">
+                <a
+                  href="https://example4.com"
+                  target="_blank"
+                  class="text-decoration-none"
+                >
+                  <div class="card-img-top border-0 shadow-sm template-card">
+                    <img
+                      src="images/template4.png"
+                      class="card-img-top"
+                      alt="Template 4"
+                    />
+                  </div>
+                </a>
+              </div>
+
+              <div class="col-sm-6 col-lg-4">
+                <a
+                  href="https://example5.com"
+                  target="_blank"
+                  class="text-decoration-none"
+                >
+                  <div class="card-img-top border-0 shadow-sm template-card">
+                    <img
+                      src="images/template5.png"
+                      class="card-img-top"
+                      alt="Template 5"
+                    />
+                  </div>
+                </a>
+              </div>
+
+              <div class="col-sm-6 col-lg-4">
+                <a
+                  href="https://example6.com"
+                  target="_blank"
+                  class="text-decoration-none"
+                >
+                  <div class="card-img-top border-0 shadow-sm template-card">
+                    <img
+                      src="images/template6.png"
+                      class="card-img-top"
+                      alt="Template 6"
+                    />
+                  </div>
+                </a>
+              </div>
+              <div class="col-sm-6 col-lg-4">
+                <a
+                  href="https://example6.com"
+                  target="_blank"
+                  class="text-decoration-none"
+                >
+                  <div class="card-img-top border-0 shadow-sm template-card">
+                    <img
+                      src="images/template7.png"
+                      class="card-img-top align-content-center"
+                      alt="Template 6"
+                    />
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section - About -->
+        <section class="section section-bg-edge choose-area pt-120 pb-90">
+          <div class="container">
+            <div class="row align-items-center">
+              <!-- Text Content -->
+              <div class="col-lg-5">
+                <div class="choose-content mb-30" data-aos="fade-right">
+                  <span class="subtitle"
+                    >Why Choose BizCento Restaurant Platform</span
+                  >
+                  <h2 class="title">About Us</h2>
+                  <p class="text">
+                    Discover BizCento—your culinary companion for diverse
+                    flavors and top-tier restaurants. From gourmet to casual,
+                    explore menus, place orders, and enjoy a seamless dining
+                    hub. <br /><br />
+                    Elevate your gastronomic journey with the simplicity of
+                    BizCento, where indulgence is just a click away.
+                  </p>
+                  <div class="d-flex align-items-center">
+                    <a
+                      href="page-about.html"
+                      class="btn btn-outline-primary me-3"
+                      ><span>Know More</span></a
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <!-- Cards -->
+              <div class="col-lg-7">
+                <div class="row justify-content-center">
+                  <div class="col-xl-4 col-sm-6" data-aos="fade-up">
+                    <div class="card-about mb-30">
+                      <div class="card-icon">
+                        <img
+                          src="images/realtime order.png"
+                          class="icon-custom"
+                          alt="Realtime order"
+                        />
+                      </div>
+                      <div class="card-content">
+                        <h5 class="card-title">Realtime order</h5>
+                        <p class="card-text">
+                          Instantly track orders, live updates
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-xl-4 col-sm-6" data-aos="fade-up">
+                    <div class="card-about mb-30">
+                      <div class="card-icon">
+                        <img src="images/QR Builder.png" alt="QR Builder" />
+                      </div>
+                      <div class="card-content">
+                        <h5 class="card-title">QR Builder</h5>
+                        <p class="card-text">
+                          Create instant QR codes with QR Builder
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-xl-4 col-sm-6" data-aos="fade-up">
+                    <div class="card-about mb-30">
+                      <div class="card-icon">
+                        <img
+                          src="images/whatsapp notification.png"
+                          alt="Whatsapp notification"
+                        />
+                      </div>
+                      <div class="card-content">
+                        <h5 class="card-title">Whatsapp notification</h5>
+                        <p class="card-text">Stay connected on WhatsApp</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-xl-4 col-sm-6" data-aos="fade-up">
+                    <div class="card-about mb-30">
+                      <div class="card-icon">
+                        <img src="images/pos.png" alt="POS" />
+                      </div>
+                      <div class="card-content">
+                        <h5 class="card-title">POS</h5>
+                        <p class="card-text">
+                          Efficient POS system for seamless transactions
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-xl-4 col-sm-6" data-aos="fade-up">
+                    <div class="card-about mb-30">
+                      <div class="card-icon">
+                        <img
+                          src="images/progressive web app.png"
+                          alt="Progressive Web App"
+                        />
+                      </div>
+                      <div class="card-content">
+                        <h5 class="card-title">Progressive Web App</h5>
+                        <p class="card-text">Fast, reliable, and engaging</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-xl-4 col-sm-6" data-aos="fade-up">
+                    <div class="card-about mb-30">
+                      <div class="card-icon">
+                        <img
+                          src="images/amazon aws s3.png"
+                          alt="Amazon AWS s3"
+                        />
+                      </div>
+                      <div class="card-content">
+                        <h5 class="card-title">Amazon AWS s3</h5>
+                        <p class="card-text">
+                          Secure, scalable, and reliable storage
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="user-profile-area">
+          <div class="container">
+            <!-- Section Title -->
+            <div class="section-title text-center">
+              <span class="subtitle">Our Featured Users</span>
+              <h2 class="title">Take a Look at The Featured Users</h2>
+            </div>
+            <!-- Cards Wrapper -->
+            <div class="cards-wrapper no-selection">
+              <!-- Card 1 -->
+              <div class="feature-card">
+                <div class="card-icon">
+                  <img src="images/fastifo.jpg" alt="fastifo" />
+                </div>
+                <h3 class="card-name">FastiFo</h3>
+                <div class="card-social">
+                  <a href="#"><i class="fab fa-dribbble"></i></a>
+                  <a href="#"><i class="fab fa-instagram"></i></a>
+                  <a href="#"><i class="fab fa-linkedin"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+                <a href="#" class="card-btn">View Website</a>
+              </div>
+
+              <!-- Card 2 -->
+              <div class="feature-card">
+                <div class="card-icon">
+                  <img src="images/lunasky.jpg" alt="lunasky" />
+                </div>
+                <h3 class="card-name">LunaSky</h3>
+                <div class="card-social">
+                  <a href="#"><i class="fab fa-dribbble"></i></a>
+                  <a href="#"><i class="fab fa-instagram"></i></a>
+                  <a href="#"><i class="fab fa-linkedin"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+                <a href="#" class="card-btn">View Website</a>
+              </div>
+
+              <!-- Card 3 -->
+              <div class="feature-card">
+                <div class="card-icon">
+                  <img src="images/neopulse.jpg" alt="neopulse" />
+                </div>
+                <h3 class="card-name">NeoPulse</h3>
+                <div class="card-social">
+                  <a href="#"><i class="fab fa-dribbble"></i></a>
+                  <a href="#"><i class="fab fa-instagram"></i></a>
+                  <a href="#"><i class="fab fa-linkedin"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+                <a href="#" class="card-btn">View Website</a>
+              </div>
+
+              <!-- Card 4 -->
+              <div class="feature-card">
+                <div class="card-icon">
+                  <img src="images/starlight.jpg" alt="starlight" />
+                </div>
+                <h3 class="card-name">StarLight</h3>
+                <div class="card-social">
+                  <a href="#"><i class="fab fa-dribbble"></i></a>
+                  <a href="#"><i class="fab fa-instagram"></i></a>
+                  <a href="#"><i class="fab fa-linkedin"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+                <a href="#" class="card-btn">View Website</a>
+              </div>
+
+              <!-- Card 5 -->
+              <div class="feature-card">
+                <div class="card-icon">
+                  <img src="images/aerox.jpg" alt="aerox" />
+                </div>
+                <h3 class="card-name">AeroX</h3>
+                <div class="card-social">
+                  <a href="#"><i class="fab fa-dribbble"></i></a>
+                  <a href="#"><i class="fab fa-instagram"></i></a>
+                  <a href="#"><i class="fab fa-linkedin"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+                <a href="#" class="card-btn">View Website</a>
+              </div>
+
+              <!-- Card 6 -->
+              <div class="feature-card">
+                <div class="card-icon">
+                  <img src="images/zenith.jpg" alt="zenith" />
+                </div>
+                <h3 class="card-name">Zenith</h3>
+                <div class="card-social">
+                  <a href="#"><i class="fab fa-dribbble"></i></a>
+                  <a href="#"><i class="fab fa-instagram"></i></a>
+                  <a href="#"><i class="fab fa-linkedin"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+                <a href="#" class="card-btn">View Website</a>
+              </div>
+
+              <!-- Card 7 -->
+              <div class="feature-card">
+                <div class="card-icon">
+                  <img src="images/pixelwave.jpg" alt="pixelwave" />
+                </div>
+                <h3 class="card-name">PixelWave</h3>
+                <div class="card-social">
+                  <a href="#"><i class="fab fa-dribbble"></i></a>
+                  <a href="#"><i class="fab fa-instagram"></i></a>
+                  <a href="#"><i class="fab fa-linkedin"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+                <a href="#" class="card-btn">View Website</a>
+              </div>
+
+              <!-- Card 8 -->
+              <div class="feature-card">
+                <div class="card-icon">
+                  <img src="images/novaray.jpg" alt="novaray" />
+                </div>
+                <h3 class="card-name">NovaRay</h3>
+                <div class="card-social">
+                  <a href="#"><i class="fab fa-dribbble"></i></a>
+                  <a href="#"><i class="fab fa-instagram"></i></a>
+                  <a href="#"><i class="fab fa-linkedin"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+                <a href="#" class="card-btn">View Website</a>
+              </div>
+            </div>
+
+            <!-- Pagination Dots -->
+            <div class="dots-wrapper">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Testimonial Section -->
+        <section class="testimonial-area">
+          <h2 class="testimonial-title text-center">Our Happy Clients</h2>
+          <!-- Example Restaurant Image -->
+          <img
+            src="images/happy client.jpg"
+            alt="Happy Clients"
+            class="top-img"
+          />
+
+          <!-- Swiper Slider -->
+          <div class="swiper testimonial-slider">
+            <div class="swiper-wrapper">
+              <!-- Testimonial 1 -->
+              <div class="swiper-slide slider-item">
+                <div class="quote"><i class="fas fa-quote-left icon"></i></div>
+                <p class="text">
+                  Amazing food and cozy place! Loved the desserts.
+                </p>
+                <div class="client">
+                  <div class="image">
+                    <img
+                      src="https://randomuser.me/api/portraits/men/32.jpg"
+                      alt="Client"
+                    />
+                  </div>
+                  <div class="content">
+                    <p class="name">John Doe</p>
+                    <p class="designation">Food Blogger</p>
+                  </div>
+                </div>
+              </div>
+              <!-- Testimonial 2 -->
+              <div class="swiper-slide slider-item">
+                <div class="quote"><i class="fas fa-quote-left icon"></i></div>
+                <p class="text">
+                  Best dining experience ever! Staff was super friendly.
+                </p>
+                <div class="client">
+                  <div class="image">
+                    <img
+                      src="https://randomuser.me/api/portraits/women/44.jpg"
+                      alt="Client"
+                    />
+                  </div>
+                  <div class="content">
+                    <p class="name">Jane Smith</p>
+                    <p class="designation">Chef</p>
+                  </div>
+                </div>
+              </div>
+              <!-- Testimonial 3 -->
+              <div class="swiper-slide slider-item">
+                <div class="quote"><i class="fas fa-quote-left icon"></i></div>
+                <p class="text">
+                  Perfect place for family dinners. Highly recommend!
+                </p>
+                <div class="client">
+                  <div class="image">
+                    <img
+                      src="https://randomuser.me/api/portraits/men/65.jpg"
+                      alt="Client"
+                    />
+                  </div>
+                  <div class="content">
+                    <p class="name">Mike Ross</p>
+                    <p class="designation">Food Critic</p>
+                  </div>
+                </div>
+              </div>
+              <!-- Testimonial 4 -->
+              <div class="swiper-slide slider-item">
+                <div class="quote"><i class="fas fa-quote-left icon"></i></div>
+                <p class="text">
+                  Loved the ambiance and delicious meals. Will visit again!
+                </p>
+                <div class="client">
+                  <div class="image">
+                    <img
+                      src="https://randomuser.me/api/portraits/women/55.jpg"
+                      alt="Client"
+                    />
+                  </div>
+                  <div class="content">
+                    <p class="name">Sarah Lee</p>
+                    <p class="designation">Restaurant Reviewer</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Swiper Navigation -->
+            <div class="swiper-pagination"></div>
+          </div>
+        </section>
+
+       <section class="sponsor pb-120">
+  <div class="container">
+    <div class="row">
+      <div class="col-12">
+        <div class="section-title text-center" data-aos="fade-up">
+          <span class="subtitle">Our Partners</span>
+          <h2 class="title">Take a Look at Our Amazing Partners</h2>
+        </div>
+      </div>
+      <div class="col-12">
+        <div class="swiper sponsor-slider">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="item-single d-flex justify-content-center">
+                <div class="sponsor-img">
+                  <a href="#" target="_blank"><img src="images/vectro.png" alt="vectro"></a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="item-single d-flex justify-content-center">
+                <div class="sponsor-img">
+                  <a href="#" target="_blank"><img src="images/zetixe.png" alt="zetixe"></a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="item-single d-flex justify-content-center">
+                <div class="sponsor-img">
+                  <a href="#" target="_blank"><img src="images/wepidra.png" alt="wepidra"></a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="item-single d-flex justify-content-center">
+                <div class="sponsor-img">
+                  <a href="#" target="_blank"><img src="images/avexi.png" alt="avexi"></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-paginations text-center"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="footer-area">
+    <div class="footer-top pt-5 pb-5">
+        <div class="container">
+            <div class="row">
+
+                <!-- Logo & Description -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-widget text-lg-start">
+                        <div class="mb-3">
+                            <a href="https://bizcento.com" class="d-inline-block">
+                                <img src="https://bizcento.com/assets/front/img/2a76504cba74e8ff493ddbb768300a288ffcb1ec.png" alt="Logo" class="img-fluid">
+                            </a>
+                        </div>
+                        <p>BizCento: Elevate dining. Multitenant hub for diverse flavors, seamless orders from top-tier restaurants. Subscribe for a unique culinary journey.</p>
+                        <div class="social-link mt-3">
+                            <a href="#" class="text-white me-2"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="text-white me-2"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="text-white me-2"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Useful Links -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <div class="footer-widget   text-lg-start">
+                        <h5 class="mb-3">Useful Links</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="/p/terms-&-conditions" class=" text-decoration-none">Terms & Conditions</a></li>
+                            <li><a href="/p/privacy-policy" class=" text-decoration-none">Privacy Policy</a></li>
+                            <li><a href="/faq" class=" text-decoration-none">FAQ</a></li>
+                            <li><a href="/listings" class=" text-decoration-none">Listings</a></li>
+                            <li><a href="/blog" class=" text-decoration-none">Blogs</a></li>
+                            <li><a href="/contact" class=" text-decoration-none">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="footer-widget text-lg-start">
+                        <h5 class="mb-3">Contact Info</h5>
+                        <ul class="list-unstyled">
+                            <li class="d-flex align-items-start mb-2">
+                                <i class="fas fa-map-marker-alt  "></i>
+                                <span>California, USA London, United Kingdom Melbourne, Australia</span>
+                            </li>
+                            <li class="d-flex align-items-start mb-2">
+                                <i class="fas fa-phone  "></i>
+                                <a href="tel:00123456789" class="  text-decoration-none">+8434197502, +2350575099, +23576039607</a>
+                            </li>
+                            <li class="d-flex align-items-start me-2">
+                                <i class="fas fa-envelope  "></i>
+                                <a href="mailto:contact@bizcento.com" class="text-decoration-none">contact@bizcento.com</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-widget   text-lg-start">
+                        <h5 class="mb-3">Newsletter</h5>
+                        <p>Get latest updates first</p>
+                        <form id="footerSubscriber" action="https://bizcento.com/subscribe" method="POST">
+                            <input type="hidden" name="_token" value="g8byfSOoozguJSZdEndm456Ej1Gg1dPUJrnvM4Hb">
+                            <div class="mb-2">
+                                <input type="email" name="email" class="form-control" placeholder="Enter Your Email" required>
+                            </div>
+                            <div>
+                               <button type="submit" class="btn w-100 subscribe-btn">Subscribe</button>
+                            </div>
+                            <p class="err-email text-danger mt-1"></p>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="copy-right-area text-center bg-secondary py-3">
+        <div class="container  ">
+            <p class="mb-0 text-white">Copyright © 2024. All rights reserved by BizCento.</p>
+        </div>
+    </div>
+</footer>
+
+          <!-- Back To Top -->
+          <button id="back-to-top" class="back-to-top">
+            <i class="ti ti-angle-up"></i>
+          </button>
+        </footer>
+        <!-- Footer / End -->
+      </div>
+      <!-- Content / End -->
+
+      <!-- Panel Mobile -->
+      <nav id="panel-mobile">
+        <div class="module module-logo bg-dark dark">
+          <a href="#">
+            <img src="images/logo.png" alt="" width="200" />
+          </a>
+          <button class="close" data-toggle="panel-mobile">
+            <i class="ti ti-close"></i>
+          </button>
+        </div>
+        <nav class="module module-navigation"></nav>
+        <div class="module module-social">
+          <h6 class="text-sm mb-3">Follow Us!</h6>
+          <a href="#" class="icon icon-social icon-circle icon-sm icon-facebook"
+            ><i class="fa fa-facebook"></i
+          ></a>
+          <a href="#" class="icon icon-social icon-circle icon-sm icon-google"
+            ><i class="fa fa-google"></i
+          ></a>
+          <a href="#" class="icon icon-social icon-circle icon-sm icon-twitter"
+            ><i class="fa fa-twitter"></i
+          ></a>
+          <a href="#" class="icon icon-social icon-circle icon-sm icon-youtube"
+            ><i class="fa fa-youtube"></i
+          ></a>
+          <a
+            href="#"
+            class="icon icon-social icon-circle icon-sm icon-instagram"
+            ><i class="fa fa-instagram"></i
+          ></a>
+        </div>
+      </nav>
+
+      <!-- Body Overlay -->
+      <!-- <div id="body-overlay"></div>
+    </div> -->
+
+    <!-- Modal / Product -->
+    <!-- <div class="modal fade product-modal" id="product-modal" role="dialog">
+      <div class="modal-dialog" role="document">
+        <div class="modal-content">
+          <div class="modal-header modal-header-lg dark bg-dark">
+            <div class="bg-image">
+              <img src="images/modal-add.jpg" alt="" />
+            </div>
+            <h4 class="modal-title">Specify your dish</h4>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Close"
+            >
+              <i class="ti ti-close"></i>
+            </button>
+          </div>
+          <div class="modal-product-details">
+            <div class="row align-items-center">
+              <div class="col-9">
+                <h6 class="mb-1 product-modal-name">Boscaiola Pasta</h6>
+                <span class="text-muted product-modal-ingredients"
+                  >Pasta, Cheese, Tomatoes, Olives</span
+                >
+              </div>
+              <div class="col-3 text-lg text-right">
+                $<span class="product-modal-price"></span>
+              </div>
+            </div>
+          </div>
+          <div class="modal-body panel-details-container">
+            
+            <div class="panel-details panel-details-size">
+              <h5 class="panel-details-title">
+                <label class="custom-control custom-radio">
+                  <input
+                    name="radio_title_size"
+                    type="radio"
+                    class="custom-control-input"
+                  />
+                  <span class="custom-control-indicator"></span>
+                </label>
+                <a href="#panel-details-sizes-list" data-toggle="collapse"
+                  >Size</a
+                >
+              </h5>
+              <div id="panel-details-sizes-list" class="collapse show">
+                <div class="panel-details-content">
+                  <div class="product-modal-sizes">
+                    <div class="form-group">
+                      <label class="custom-control custom-radio">
+                        <input
+                          name="radio_size"
+                          type="radio"
+                          class="custom-control-input"
+                          checked=""
+                        />
+                        <span class="custom-control-indicator"></span>
+                        <span class="custom-control-description"
+                          >Small - 100g ($9.99)</span
+                        >
+                      </label>
+                    </div>
+                    <div class="form-group">
+                      <label class="custom-control custom-radio">
+                        <input
+                          name="radio_size"
+                          type="radio"
+                          class="custom-control-input"
+                        />
+                        <span class="custom-control-indicator"></span>
+                        <span class="custom-control-description"
+                          >Medium - 200g ($14.99)</span
+                        >
+                      </label>
+                    </div>
+                    <div class="form-group">
+                      <label class="custom-control custom-radio">
+                        <input
+                          name="radio_size"
+                          type="radio"
+                          class="custom-control-input"
+                        />
+                        <span class="custom-control-indicator"></span>
+                        <span class="custom-control-description"
+                          >Large - 350g ($21.99)</span
+                        >
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div> -->
+            <!-- Panel Details / Additions -->
+            <!-- <div class="panel-details panel-details-additions">
+              <h5 class="panel-details-title">
+                <label class="custom-control custom-radio">
+                  <input
+                    name="radio_title_additions"
+                    type="radio"
+                    class="custom-control-input"
+                  />
+                  <span class="custom-control-indicator"></span>
+                </label>
+                <a
+                  href="#panel-details-additions-content"
+                  data-toggle="collapse"
+                  >Additions</a
+                >
+              </h5>
+              <div id="panel-details-additions-content" class="collapse">
+                <div class="panel-details-content">
+                   
+                  <div class="row product-modal-additions">
+                    <div class="col-sm-6">
+                      <div class="form-group">
+                        <label class="custom-control custom-checkbox">
+                          <input type="checkbox" class="custom-control-input" />
+                          <span class="custom-control-indicator"></span>
+                          <span class="custom-control-description"
+                            >Tomato ($1.29)</span
+                          >
+                        </label>
+                      </div>
+                      <div class="form-group">
+                        <label class="custom-control custom-checkbox">
+                          <input type="checkbox" class="custom-control-input" />
+                          <span class="custom-control-indicator"></span>
+                          <span class="custom-control-description"
+                            >Ham ($1.29)</span
+                          >
+                        </label>
+                      </div>
+                      <div class="form-group">
+                        <label class="custom-control custom-checkbox">
+                          <input type="checkbox" class="custom-control-input" />
+                          <span class="custom-control-indicator"></span>
+                          <span class="custom-control-description"
+                            >Chicken ($1.29)</span
+                          >
+                        </label>
+                      </div>
+                    </div>
+                    <div class="col-sm-6">
+                      <div class="form-group">
+                        <label class="custom-control custom-checkbox">
+                          <input type="checkbox" class="custom-control-input" />
+                          <span class="custom-control-indicator"></span>
+                          <span class="custom-control-description"
+                            >Cheese($1.29)</span
+                          >
+                        </label>
+                      </div>
+                      <div class="form-group">
+                        <label class="custom-control custom-checkbox">
+                          <input type="checkbox" class="custom-control-input" />
+                          <span class="custom-control-indicator"></span>
+                          <span class="custom-control-description"
+                            >Bacon ($1.29)</span
+                          >
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div> -->
+            <!-- Panel Details / Other -->
+            <!-- <div class="panel-details panel-details-form">
+              <h5 class="panel-details-title">
+                <label class="custom-control custom-radio">
+                  <input
+                    name="radio_title_other"
+                    type="radio"
+                    class="custom-control-input"
+                  />
+                  <span class="custom-control-indicator"></span>
+                </label>
+                <a href="#panel-details-other" data-toggle="collapse">Other</a>
+              </h5>
+              <div id="panel-details-other" class="collapse">
+                <form action="#">
+                  <textarea
+                    cols="30"
+                    rows="4"
+                    class="form-control"
+                    placeholder="Put this any other informations..."
+                  ></textarea>
+                </form>
+              </div>
+            </div>
+          </div>
+          <button
+            type="button"
+            class="modal-btn btn btn-secondary btn-block btn-lg"
+            data-action="add-to-cart"
+          >
+            <span>Add to Cart</span>
+          </button>
+          <button
+            type="button"
+            class="modal-btn btn btn-secondary btn-block btn-lg"
+            data-action="update-cart"
+          >
+            <span>Update</span>
+          </button>
+        </div>
+      </div>
+    </div> -->
+
+    <!-- Video Modal / Demo -->
+    <!-- <div class="modal modal-video fade" id="modalVideo" role="dialog">
+      <button class="close" data-dismiss="modal">
+        <i class="ti ti-close"></i>
+      </button>
+      <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+          <iframe height="500"></iframe>
+        </div>
+      </div>
+    </div> -->
+
+    <!-- Cookies Bar -->
+    <!-- <div id="cookies-bar" class="body-bar cookies-bar">
+      <div class="body-bar-container container">
+        <div class="body-bar-text">
+          <h4 class="mb-2">Cookies & GDPR</h4>
+          <p>
+            This is a sample Cookies / GDPR information. You can use it easily
+            on your site and even add link to <a href="#">Privacy Policy</a>.
+          </p>
+        </div>
+        <div class="body-bar-action">
+          <button class="btn btn-primary" data-accept="cookies">
+            <span>Accept</span>
+          </button>
+        </div>
+      </div>
+    </div> -->
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+
+    <!-- JS Core -->
+    <script src="js/core.js"></script>
+  </body>
+</html>
